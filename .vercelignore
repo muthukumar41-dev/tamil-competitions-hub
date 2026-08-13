@@ -1,0 +1,13 @@
+Backend/
+backend-dotnet/
+**/bin/
+**/obj/
+**/.vs/
+**/wwwroot/uploads/
+server/uploads/
+server/dist/
+frontend/dist/
+**/*.md
+!README.md
+.git/
+agent-transcripts/

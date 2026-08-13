@@ -1,0 +1,3 @@
+# This file should be committed. Used by Prisma Migrate.
+
+provider = "postgresql"

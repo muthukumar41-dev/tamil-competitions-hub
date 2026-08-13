@@ -1,0 +1,70 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model District {
+  id          Int           @id @default(autoincrement())
+  nameEnglish String
+  nameTamil   String
+  users       User[]
+  competitions Competition[]
+
+  @@map("districts")
+}
+
+model User {
+  id                 Int           @id @default(autoincrement())
+  username           String        @unique
+  passwordHash       String
+  name               String
+  role               String
+  volunteerCode      String?       @unique
+  districtId         Int?
+  status             String        @default("Active")
+  mustChangePassword Boolean       @default(false)
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  district           District?     @relation(fields: [districtId], references: [id])
+  competitions       Competition[]
+
+  @@index([role])
+  @@index([districtId])
+  @@map("users")
+}
+
+model Competition {
+  id                   Int       @id @default(autoincrement())
+  competitionName      String
+  competitionScope     String
+  districtId           Int?
+  date                 DateTime  @db.Date
+  time                 String
+  venue                String
+  brochurePath         String
+  brochureOriginalName String
+  brochureContentType  String
+  createdByUserId      Int
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+  district             District? @relation(fields: [districtId], references: [id])
+  createdBy            User      @relation(fields: [createdByUserId], references: [id])
+
+  @@index([competitionScope])
+  @@index([districtId])
+  @@index([createdByUserId])
+  @@index([date])
+  @@map("competitions")
+}
+
+model IdSequence {
+  name  String @id
+  value Int    @default(0)
+
+  @@map("id_sequences")
+}

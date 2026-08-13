@@ -1,0 +1,6 @@
+@TamilCompetitionsHub.API_HostAddress = http://localhost:5285
+
+GET {{TamilCompetitionsHub.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TamilCompetitionsHub.Models", "TamilCompetitionsHub.Models\TamilCompetitionsHub.Models.csproj", "{506B332C-188B-4FF8-BF67-55A5A5E502CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TamilCompetitionsHub.Data", "TamilCompetitionsHub.Data\TamilCompetitionsHub.Data.csproj", "{DDCFEC81-F2AE-4039-8379-E8E6C9D0BB46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TamilCompetitionsHub.Business", "TamilCompetitionsHub.Business\TamilCompetitionsHub.Business.csproj", "{FE820A6A-C58D-466D-AA80-EF7FC8B982A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TamilCompetitionsHub.API", "TamilCompetitionsHub.API\TamilCompetitionsHub.API.csproj", "{45EA9A3B-AD2F-4671-BEC3-F27B50FB9960}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{506B332C-188B-4FF8-BF67-55A5A5E502CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{506B332C-188B-4FF8-BF67-55A5A5E502CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{506B332C-188B-4FF8-BF67-55A5A5E502CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{506B332C-188B-4FF8-BF67-55A5A5E502CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDCFEC81-F2AE-4039-8379-E8E6C9D0BB46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDCFEC81-F2AE-4039-8379-E8E6C9D0BB46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDCFEC81-F2AE-4039-8379-E8E6C9D0BB46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDCFEC81-F2AE-4039-8379-E8E6C9D0BB46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE820A6A-C58D-466D-AA80-EF7FC8B982A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE820A6A-C58D-466D-AA80-EF7FC8B982A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE820A6A-C58D-466D-AA80-EF7FC8B982A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE820A6A-C58D-466D-AA80-EF7FC8B982A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45EA9A3B-AD2F-4671-BEC3-F27B50FB9960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45EA9A3B-AD2F-4671-BEC3-F27B50FB9960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45EA9A3B-AD2F-4671-BEC3-F27B50FB9960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45EA9A3B-AD2F-4671-BEC3-F27B50FB9960}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
